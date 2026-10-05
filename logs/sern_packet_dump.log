@@ -1,0 +1,150 @@
+[2026-10-08 00:00:00] TRACE [PHONEWAVE/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:03:17] WARN  [PHONEWAVE/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 00:06:34] INFO  [PHONEWAVE/kernel] garbage collector freed 412 pages
+[2026-10-08 00:09:51] WARN  [PHONEWAVE/daemon] garbage collector freed 412 pages
+[2026-10-08 00:12:08] TRACE [PHONEWAVE/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 00:15:25] TRACE [PHONEWAVE/sync] rotated ephemeral session salt
+[2026-10-08 00:18:42] AUDIT [PHONEWAVE/net] garbage collector freed 412 pages
+[2026-10-08 00:21:59] AUDIT [PHONEWAVE/sync] rotated ephemeral session salt
+[2026-10-08 00:24:16] INFO  [PHONEWAVE/auth] garbage collector freed 412 pages
+[2026-10-08 00:27:33] AUDIT [PHONEWAVE/worker] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 00:30:50] TRACE [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 00:33:07] AUDIT [PHONEWAVE/net] garbage collector freed 412 pages
+[2026-10-08 01:36:24] DEBUG [PHONEWAVE/cache] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 01:39:41] INFO  [PHONEWAVE/daemon] heartbeat ack latency=14ms
+[2026-10-08 01:42:58] WARN  [PHONEWAVE/sync] heartbeat ack latency=14ms
+[2026-10-08 01:45:15] TRACE [PHONEWAVE/worker] rotated ephemeral session salt
+[2026-10-08 01:48:32] DEBUG [PHONEWAVE/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:51:49] WARN  [PHONEWAVE/auth] garbage collector freed 412 pages
+[2026-10-08 01:54:06] TRACE [PHONEWAVE/daemon] heartbeat ack latency=14ms
+[2026-10-08 01:57:23] DEBUG [PHONEWAVE/net] heartbeat ack latency=14ms
+[2026-10-08 01:00:40] INFO  [PHONEWAVE/auth] skipping deprecated legacy hook
+[2026-10-08 01:03:57] AUDIT [PHONEWAVE/auth] heartbeat ack latency=14ms
+[2026-10-08 01:06:14] INFO  [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 01:09:31] TRACE [PHONEWAVE/kernel] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 02:12:48] INFO  [PHONEWAVE/sync] skipping deprecated legacy hook
+[2026-10-08 02:15:05] AUDIT [PHONEWAVE/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:18:22] INFO  [PHONEWAVE/sync] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:21:39] DEBUG [PHONEWAVE/daemon] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 02:24:56] AUDIT [PHONEWAVE/net] heartbeat ack latency=14ms
+[2026-10-08 02:27:13] INFO  [PHONEWAVE/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:30:30] WARN  [PHONEWAVE/auth] garbage collector freed 412 pages
+[2026-10-08 02:33:47] WARN  [PHONEWAVE/cache] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:36:04] TRACE [PHONEWAVE/net] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:39:21] WARN  [PHONEWAVE/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 02:42:38] INFO  [PHONEWAVE/kernel] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 02:45:55] INFO  [PHONEWAVE/cache] heartbeat ack latency=14ms
+[2026-10-08 03:48:12] DEBUG [PHONEWAVE/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:51:29] AUDIT [PHONEWAVE/cache] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 03:54:46] AUDIT [PHONEWAVE/cron] garbage collector freed 412 pages
+[2026-10-08 03:57:03] DEBUG [PHONEWAVE/daemon] garbage collector freed 412 pages
+[2026-10-08 03:00:20] DEBUG [PHONEWAVE/daemon] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 03:03:37] TRACE [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 03:06:54] TRACE [PHONEWAVE/sync] skipping deprecated legacy hook
+[2026-10-08 03:09:11] INFO  [PHONEWAVE/cache] skipping deprecated legacy hook
+[2026-10-08 03:12:28] AUDIT [PHONEWAVE/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:15:45] INFO  [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 03:18:02] WARN  [PHONEWAVE/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:21:19] WARN  [PHONEWAVE/net] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 04:24:36] INFO  [PHONEWAVE/cron] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 04:27:53] DEBUG [PHONEWAVE/cache] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 04:30:10] INFO  [PHONEWAVE/daemon] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:33:27] AUDIT [PHONEWAVE/sync] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 04:36:44] INFO  [PHONEWAVE/cron] skipping deprecated legacy hook
+[2026-10-08 04:39:01] INFO  [PHONEWAVE/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 04:42:18] INFO  [PHONEWAVE/net] rotated ephemeral session salt
+[2026-10-08 04:45:35] AUDIT [PHONEWAVE/auth] rotated ephemeral session salt
+[2026-10-08 04:48:52] WARN  [PHONEWAVE/cron] skipping deprecated legacy hook
+[2026-10-08 04:51:09] INFO  [PHONEWAVE/cache] rotated ephemeral session salt
+[2026-10-08 04:54:26] AUDIT [PHONEWAVE/auth] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 04:57:43] TRACE [PHONEWAVE/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:00:00] WARN  [PHONEWAVE/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:03:17] AUDIT [PHONEWAVE/sync] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:06:34] DEBUG [PHONEWAVE/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:09:51] WARN  [PHONEWAVE/worker] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:12:08] DEBUG [PHONEWAVE/daemon] skipping deprecated legacy hook
+[2026-10-08 05:15:25] DEBUG [PHONEWAVE/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:18:42] AUDIT [PHONEWAVE/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:21:59] AUDIT [PHONEWAVE/daemon] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 05:24:16] DEBUG [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 05:27:33] WARN  [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 05:30:50] DEBUG [PHONEWAVE/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:33:07] INFO  [PHONEWAVE/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:36:24] AUDIT [PHONEWAVE/cache] rotated ephemeral session salt
+[2026-10-08 06:39:41] INFO  [PHONEWAVE/cron] garbage collector freed 412 pages
+[2026-10-08 06:42:58] AUDIT [PHONEWAVE/worker] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:45:15] TRACE [PHONEWAVE/net] skipping deprecated legacy hook
+[2026-10-08 06:48:32] INFO  [PHONEWAVE/worker] rotated ephemeral session salt
+[2026-10-08 06:51:49] DEBUG [PHONEWAVE/daemon] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 06:54:06] AUDIT [PHONEWAVE/cron] heartbeat ack latency=14ms
+[2026-10-08 06:57:23] DEBUG [PHONEWAVE/auth] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 06:00:40] TRACE [PHONEWAVE/net] heartbeat ack latency=14ms
+[2026-10-08 06:03:57] INFO  [PHONEWAVE/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:06:14] WARN  [PHONEWAVE/sync] skipping deprecated legacy hook
+[2026-10-08 06:09:31] TRACE [PHONEWAVE/kernel] garbage collector freed 412 pages
+[2026-10-08 07:12:48] DEBUG [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 07:15:05] TRACE [PHONEWAVE/sync] garbage collector freed 412 pages
+[2026-10-08 07:18:22] AUDIT [PHONEWAVE/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 07:21:39] AUDIT [PHONEWAVE/auth] skipping deprecated legacy hook
+[2026-10-08 07:24:56] INFO  [PHONEWAVE/sync] garbage collector freed 412 pages
+[2026-10-08 07:27:13] DEBUG [PHONEWAVE/worker] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:30:30] DEBUG [PHONEWAVE/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:33:47] TRACE [PHONEWAVE/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:36:04] DEBUG [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 07:39:21] AUDIT [PHONEWAVE/net] garbage collector freed 412 pages
+[2026-10-08 07:42:38] INFO  [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 07:45:55] INFO  [PHONEWAVE/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 08:48:12] DEBUG [PHONEWAVE/auth] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:51:29] WARN  [PHONEWAVE/net] heartbeat ack latency=14ms
+[2026-10-08 08:54:46] WARN  [PHONEWAVE/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 08:57:03] DEBUG [PHONEWAVE/kernel] garbage collector freed 412 pages
+[2026-10-08 08:00:20] INFO  [PHONEWAVE/sync] rotated ephemeral session salt
+[2026-10-08 08:03:37] TRACE [PHONEWAVE/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 08:06:54] TRACE [PHONEWAVE/cron] skipping deprecated legacy hook
+[2026-10-08 08:09:11] WARN  [PHONEWAVE/sync] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:12:28] AUDIT [PHONEWAVE/cron] garbage collector freed 412 pages
+[2026-10-08 08:15:45] INFO  [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 08:18:02] INFO  [PHONEWAVE/cache] skipping deprecated legacy hook
+[2026-10-08 08:21:19] INFO  [PHONEWAVE/auth] heartbeat ack latency=14ms
+[2026-10-08 09:24:36] DEBUG [PHONEWAVE/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:27:53] WARN  [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 09:30:10] DEBUG [PHONEWAVE/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:33:27] DEBUG [PHONEWAVE/net] garbage collector freed 412 pages
+[2026-10-08 09:36:44] INFO  [PHONEWAVE/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 09:39:01] AUDIT [PHONEWAVE/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:42:18] AUDIT [PHONEWAVE/cron] heartbeat ack latency=14ms
+[2026-10-08 09:45:35] AUDIT [PHONEWAVE/auth] heartbeat ack latency=14ms
+[2026-10-08 09:48:52] AUDIT [PHONEWAVE/sync] garbage collector freed 412 pages
+[2026-10-08 09:51:09] WARN  [PHONEWAVE/sync] rotated ephemeral session salt
+[2026-10-08 09:54:26] WARN  [PHONEWAVE/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:57:43] DEBUG [PHONEWAVE/net] garbage collector freed 412 pages
+[2026-10-08 10:00:00] DEBUG [PHONEWAVE/sync] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 10:03:17] INFO  [PHONEWAVE/daemon] heartbeat ack latency=14ms
+[2026-10-08 10:06:34] INFO  [PHONEWAVE/sync] garbage collector freed 412 pages
+[2026-10-08 10:09:51] TRACE [PHONEWAVE/kernel] skipping deprecated legacy hook
+[2026-10-08 10:12:08] AUDIT [PHONEWAVE/sync] heartbeat ack latency=14ms
+[2026-10-08 10:15:25] TRACE [PHONEWAVE/daemon] heartbeat ack latency=14ms
+[2026-10-08 10:18:42] INFO  [PHONEWAVE/worker] heartbeat ack latency=14ms
+[2026-10-08 10:21:59] AUDIT [PHONEWAVE/cache] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 10:24:16] AUDIT [PHONEWAVE/sync] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 10:27:33] WARN  [PHONEWAVE/cron] skipping deprecated legacy hook
+[2026-10-08 10:30:50] AUDIT [PHONEWAVE/daemon] heartbeat ack latency=14ms
+[2026-10-08 10:33:07] WARN  [PHONEWAVE/cron] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 11:36:24] AUDIT [PHONEWAVE/auth] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 11:39:41] WARN  [PHONEWAVE/cache] garbage collector freed 412 pages
+[2026-10-08 11:42:58] INFO  [PHONEWAVE/daemon] garbage collector freed 412 pages
+[2026-10-08 11:45:15] AUDIT [PHONEWAVE/kernel] rotated ephemeral session salt
+[2026-10-08 11:48:32] TRACE [PHONEWAVE/auth] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:51:49] DEBUG [PHONEWAVE/cron] garbage collector freed 412 pages
+[2026-10-08 11:54:06] DEBUG [PHONEWAVE/daemon] rotated ephemeral session salt
+[2026-10-08 11:57:23] DEBUG [PHONEWAVE/net] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 11:00:40] INFO  [PHONEWAVE/worker] skipping deprecated legacy hook
+[2026-10-08 11:03:57] DEBUG [PHONEWAVE/net] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:06:14] DEBUG [PHONEWAVE/auth] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 11:09:31] DEBUG [PHONEWAVE/kernel] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:12:48] WARN  [PHONEWAVE/sync] skipping deprecated legacy hook
+[2026-10-08 12:15:05] INFO  [PHONEWAVE/worker] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:18:22] DEBUG [PHONEWAVE/daemon] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:21:39] INFO  [PHONEWAVE/daemon] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
+[2026-10-08 12:24:56] TRACE [PHONEWAVE/cache] decoy_blob=d9aa0d353d8f496dab80 [CRC_FAIL]
+[2026-10-08 12:27:13] INFO  [PHONEWAVE/sync] checksum mismatch on chunk 237 -> fallback 4e4f4f4220446f6e
